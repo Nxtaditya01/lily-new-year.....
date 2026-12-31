@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Lily 💙</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #eaf5ff;
+  color: #234e78;
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 22px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.page.active {
+  display: flex;
+  animation: appear .6s ease;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.card {
+  background: rgba(255,255,255,.88);
+  border: 1px solid #c6e1fa;
+  border-radius: 25px;
+  padding: 28px 23px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 12px 35px #8ab8dc30;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: #28669e;
+}
+
+h2 {
+  color: #28669e;
+  margin-bottom: 17px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.small {
+  font-size: 13px;
+  color: #7398b9;
+}
+
+.emoji {
+  font-size: 48px;
+  margin: 12px;
+}
+
+button {
+  background: #4c91cb;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 24px;
+  margin-top: 23px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #4c91cb35;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+button:disabled {
+  opacity: .45;
+}
+
+.decor {
+  position: absolute;
+  color: #8ab9e3;
+  opacity: .55;
+  font-size: 25px;
+  animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float {
+  50% {transform: translateY(-13px) rotate(10deg);}
+}
+
+.top {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #80a9cb;
+}
+
+.progress {
+  position: absolute;
+  top: 17px;
+  color: #719bc0;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.line {
+  width: 65px;
+  height: 2px;
+  background: #9dc9ec;
+  margin: 17px auto;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  background: #edf6ff;
+  color: #326b9f;
+  border: 1px solid #c6e0f6;
+}
+
+.option.correct {
+  background: #d9f5e6;
+  color: #286d4b;
+}
+
+.option.wrong {
+  background: #fff0f0;
+  color: #a64a4a;
+}
+
+.note {
+  background: #f1f8ff;
+  padding: 17px;
+  border-radius: 15px;
+  margin: 13px 0;
+  text-align: left;
+  border: 1px solid #d4e8f9;
+}
+
+.note button {
+  margin-top: 10px;
+  padding: 9px 17px;
+}
+
+.paper {
+  background: #fff;
+  border: 1px solid #bdd8ee;
+  padding: 23px 18px;
+  border-radius: 8px;
+  box-shadow: 0 7px 25px #7daed533;
+  text-align: left;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.paper h2 {
+  text-align: center;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.paper p {
+  font-size: 14px;
+  margin: 12px 0;
+  line-height: 1.85;
+}
+
+.signature {
+  text-align: right;
+  color: #397db4;
+  margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+  <span class="decor" style="top:12%;left:12%">✦</span>
+  <span class="decor" style="top:25%;right:10%">♡</span>
+  <span class="decor" style="bottom:15%;left:8%">☁</span>
+
+  <div class="progress">A LITTLE SURPRISE · 01 / 05</div>
+
+  <div class="card">
+    <div class="top">A LITTLE WORLD MADE FOR YOU</div>
+    <div class="emoji">☁️💙</div>
+    <h1>Hey, Lily!</h1>
+    <div class="line"></div>
+    <p>
+      Somewhere between ordinary days and little conversations,
+      a small collection of memories was made.
+    </p>
+    <br>
+    <p>And this little corner of the internet is just for you. 🤍</p>
+    <button onclick="go(2)">Open your surprise →</button>
+    <p class="small">Made with care, just for Lily.</p>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+  <span class="progress">A TINY CHALLENGE · 02 / 05</span>
+  <div class="card">
+    <div class="emoji">🧩</div>
+    <h2>A Little Puzzle</h2>
+    <p>
+      Before we continue, one tiny question!
+      Choose the correct answer.
+    </p>
+    <div class="line"></div>
+    <h3 style="margin:15px 0;color:#397db4">
+      What is one thing I wish you carry into 2027?
+    </h3>
+
+    <button class="option" onclick="answer(this,false)">More worries</button>
+    <button class="option" onclick="answer(this,true)">A beautiful smile</button>
+    <button class="option" onclick="answer(this,false)">Self-doubt</button>
+
+    <p id="feedback" class="small"></p>
+    <button id="next2" onclick="go(3)" disabled>Unlock next page →</button>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+  <span class="progress">LITTLE THINGS · 03 / 05</span>
+  <div class="card">
+    <div class="emoji">🕊️</div>
+    <h2>Three Little Reminders</h2>
+    <p>Open each little envelope. There's something I want you to remember.</p>
+
+    <div class="note">
+      <b>01. About yourself 🤍</b>
+      <p id="n1" style="display:none">
+        Please don't call yourself ugly. You are not ugly, Lily.
+        I genuinely think you're pretty, and I wish you could see
+        yourself with a little more kindness.
+      </p>
+      <button onclick="reveal('n1',this)">Open note</button>
+    </div>
+
+    <div class="note">
+      <b>02. About us ☁️</b>
+      <p id="n2" style="display:none">
+        I genuinely enjoy spending time with you.
+        Our conversations, random talks and little moments
+        make me happy. I really like having you around.
+      </p>
+      <button onclick="reveal('n2',this)">Open note</button>
+    </div>
+
+    <div class="note">
+      <b>03. About 2027 ✨</b>
+      <p id="n3" style="display:none">
+        I hope this year brings you peace, happiness,
+        new opportunities and countless reasons to smile.
+        Never stop believing in yourself.
+      </p>
+      <button onclick="reveal('n3',this)">Open note</button>
+    </div>
+
+    <button id="next3" onclick="go(4)" disabled>Continue →</button>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+  <span class="progress">AN OFFICIAL APPLICATION · 04 / 05</span>
+  <div class="card">
+    <div class="emoji">💌</div>
+    <h2>A Special Application</h2>
+    <p class="small">PLEASE READ THIS LETTER CAREFULLY</p>
+    <div class="line"></div>
+
+    <div class="paper">
+      <h2>NEW YEAR APPLICATION</h2>
+      <center style="color:#80a9cb">2027 · SPECIAL EDITION</center>
+
+      <p><b>To,</b><br>My Dear Lily 🤍</p>
+
+      <p><b>Subject:</b> An application for a year full of happiness, smiles and beautiful memories.</p>
+
+      <p>Dear Lily,</p>
+
+      <p>
+        Sabse pehle, tumhe Happy New Year!
+        I hope this year turns out to be one of the most beautiful
+        chapters of your life.
+      </p>
+
+      <p>
+        Ek baat hai jo main tumhe genuinely kehna chahta hoon.
+        Tum baar-baar khud ko ugly bolti ho, aur honestly,
+        mujhe achha nahi lagta jab tum apne baare mein aisa sochti ho.
+        Tum ugly nahi ho, Lily. Please khud ko itna underestimate
+        mat kiya karo. Tum pretty ho, aur main ye dil se keh raha hoon.
+      </p>
+
+      <p>
+        Aur haan, mujhe tumhare saath bahut achha lagta hai.
+        Tumse baatein karna, random conversations, hasi-mazaak
+        aur woh chhoti-chhoti moments... ye sab mere liye
+        genuinely special hain.
+      </p>
+
+      <p>
+        Main nahi jaanta ki 2027 hamare liye kya lekar aayega,
+        but I really hope ki tum hamesha khush raho.
+        Tumhare dreams poore hon, tum apne aap par proud feel karo
+        aur kabhi apni worth ko doubt na karo.
+      </p>
+
+      <p>
+        Thank you for being yourself, Lily.
+        Thank you for making ordinary conversations
+        feel like beautiful memories.
+      </p>
+
+      <p>
+        So, my only request for this year is:
+        smile a little more, worry a little less
+        and never forget how special you are as a person.
+      </p>
+
+      <p><b>Application status:</b> Approved! ♡</p>
+
+      <div class="signature">
+        With lots of care and best wishes,<br>
+        <b>Your friend 💙</b>
+      </div>
+    </div>
+
+    <button onclick="go(5)">Read the final surprise →</button>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+  <span class="decor" style="top:12%;left:12%">✧</span>
+  <span class="decor" style="top:20%;right:10%">♡</span>
+  <span class="decor" style="bottom:15%;right:12%">✦</span>
+
+  <span class="progress">ONE LAST THING · 05 / 05</span>
+
+  <div class="card">
+    <div class="emoji">🌙🤍</div>
+    <div class="top">A NEW CHAPTER BEGINS</div>
+    <h1>Happy New Year, Lily!</h1>
+    <div class="line"></div>
+
+    <p>
+      May your 2027 be filled with happiness,
+      peaceful days, unexpected blessings
+      and beautiful memories.
+    </p>
+
+    <br>
+    <h2>Never stop smiling. 💙</h2>
+    <p>
+      And whenever you forget how wonderful you are,
+      remember this little website.
+    </p>
+
+    <div class="emoji">☁️ 🦋 💌</div>
+
+    <p class="small">A little surprise, made with a lot of thought.</p>
+
+    <button onclick="go(1)">Read it all again ↻</button>
+  </div>
+</section>
+
+<script>
+function go(number) {
+  document.querySelectorAll('.page').forEach(p => {
+    p.classList.remove('active');
+  });
+
+  document.getElementById('page' + number).classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function answer(btn, correct) {
+  const feedback = document.getElementById('feedback');
+
+  if(correct) {
+    btn.classList.add('correct');
+    feedback.innerText = "Exactly! A smile looks beautiful on you. 💙";
+    document.getElementById('next2').disabled = false;
+
+    document.querySelectorAll('.option').forEach(b => {
+      b.disabled = true;
+    });
+  } else {
+    btn.classList.add('wrong');
+    feedback.innerText = "Not this one! Try again. 🤍";
+  }
+}
+
+let opened = 0;
+
+function reveal(id, btn) {
+  const note = document.getElementById(id);
+
+  if(note.style.display === 'none') {
+    note.style.display = 'block';
+    btn.innerText = 'Opened ✓';
+    btn.disabled = true;
+    opened++;
+  }
+
+  if(opened === 3) {
+    document.getElementById('next3').disabled = false;
+  }
+}
+</script>
+
+</body>
+</html>
